@@ -8,13 +8,20 @@ new contributors, beginners in Golang and those looking to refresh their skills.
 ## 📚 Table of Contents 
 
 ### **Getting started with Pecklin**
-1. [[Installation-Guide]] - Setup Go in 5 minutes!
-2. [[First-Program]] - Run "Hello World" 🎉
+1. [[Getting started]] - This guide will help you get started with pecklin
+2. [[Reporting issues]] - If you find any issues please follow these steps to report the issue.
+3. [[Submitting contributions]] - How you can submit your contributions to pecklin
+4. [[Coding Standards]] - The standards we follow for uniformity
+5. [[Testing your changes]] - How you test your changes before submitting them 
+6. [[Commit messages]] - How to structure your commits
+7. [[Review Process]] - Review process for your pull request
+8. [[Documentation]] - Pecklin documentation
 
 ### **Running Your First Go Program**
-3. [[Variables-Control-Flow]] - Variables, If/Else, and Loops
-4. [[Functions-Slices-Maps]] - Functions, Dynamic Arrays & Key-Value Stores
-5. [[Error-Handling]] - Master the `err != nil` pattern
+1. [[Installation]] - Installation and installation verification
+2. [[Creating your workspace]] - Setting up your workspace for your programs
+3. [[Writing your first program]] - Write your first go program on the command line
+
 
 ### **Variables, Control Flow & Loops in Go!**
 6. [[Concurrency-Guide]] - Goroutines & Channels (Coming Soon!)
