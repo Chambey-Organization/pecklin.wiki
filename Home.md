@@ -18,13 +18,14 @@ new contributors, beginners in Golang and those looking to refresh their skills.
 8. [[Documentation]] - Pecklin documentation
 
 ### **Running Your First Go Program**
-1. [[Installation]] - Installation and installation verification
-2. [[Creating your workspace]] - Setting up your workspace for your programs
-3. [[Writing your first program]] - Write your first go program on the command line
+1. [Installation](https://github.com/Chambey-Organization/pecklin/wiki/Running-Your-First-Go-Program#step-1-install-go)- Installation and installation verification
+2.[Creating your workspace](https://github.com/Chambey-Organization/pecklin/wiki/Running-Your-First-Go-Program#step-3-create-your-workspace) - Setting up your workspace for your programs
+3.[Writing your first program](https://github.com/Chambey-Organization/pecklin/wiki/Running-Your-First-Go-Program#step-4-write-your-first-program-) - Write your first go program on the command line
 
 
 ### **Variables, Control Flow & Loops in Go!**
-6. [[Concurrency-Guide]] - Goroutines & Channels (Coming Soon!)
-7. [[Structs-Interfaces]] - Custom Types & Polymorphism (Coming Soon!)
+4. [Variables & Constants](https://github.com/Chambey-Organization/pecklin/wiki/Variables,-Control-Flow-&-Loops-in-Go!#-part-1-variables--constants) - Learn more about variables in go including their declarations.
+5. [Control Statements](https://github.com/Chambey-Organization/pecklin/wiki/Variables,-Control-Flow-&-Loops-in-Go!#-part-2-control-statements) - Learn more about the if and switch statements in go
+6.[Loops](https://github.com/Chambey-Organization/pecklin/wiki/Variables,-Control-Flow-&-Loops-in-Go!#-part-3-loops-only-for-but-versatile) Learn more about for loops in go.
 
 ---
