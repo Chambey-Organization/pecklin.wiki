@@ -29,15 +29,24 @@ new contributors, beginners in Golang and those looking to refresh their skills.
 
 2. [Creating your workspace](https://github.com/Chambey-Organization/pecklin/wiki/Running-Your-First-Go-Program#step-3-create-your-workspace) - Setting up your workspace for your programs
 
-3. [Writing your first program](https://github.com/Chambey-Organization/pecklin/wiki/Running-Your-First-Go-Program#step-4-write-your-first-program-) - Write your first go program on the command line
+3. [Writing your first program](https://github.com/Chambey-Organization/pecklin/wiki/Running-Your-First-Go-Program#step-4-write-your-first-program-) - Write your first Go program on the command line.
 
 
 ### **Variables, Control Flow & Loops in Go!**
 
-4. [Variables & Constants](https://github.com/Chambey-Organization/pecklin/wiki/Variables,-Control-Flow-&-Loops-in-Go!#-part-1-variables--constants) - Learn more about variables in go including their declarations.
+1. [Variables & Constants](https://github.com/Chambey-Organization/pecklin/wiki/Variables,-Control-Flow-&-Loops-in-Go!#-part-1-variables--constants) - Learn more about variables in go including their declarations.
 
-5. [Control Statements](https://github.com/Chambey-Organization/pecklin/wiki/Variables,-Control-Flow-&-Loops-in-Go!#-part-2-control-statements) - Learn more about the if and switch statements in go
+2. [Control Statements](https://github.com/Chambey-Organization/pecklin/wiki/Variables,-Control-Flow-&-Loops-in-Go!#-part-2-control-statements) - Learn more about the if and switch statements in Go.
 
-6. [Loops](https://github.com/Chambey-Organization/pecklin/wiki/Variables,-Control-Flow-&-Loops-in-Go!#-part-3-loops-only-for-but-versatile) Learn more about for loops in go.
+3. [Loops](https://github.com/Chambey-Organization/pecklin/wiki/Variables,-Control-Flow-&-Loops-in-Go!#-part-3-loops-only-for-but-versatile) Learn more about for loops in Go.
+
+### **Functions, Slices, Maps & Error Handling**
+1. [Functions](https://github.com/Chambey-Organization/pecklin/wiki/Functions,-Slices,-Maps-&-Error-Handling#-part-1-functions-your-code-superpowers) - Learn more about functions in Go and how you can use them in your program efficiently.
+
+2. [Slices](https://github.com/Chambey-Organization/pecklin/wiki/Functions,-Slices,-Maps-&-Error-Handling#-part-2-slices-dynamic-arrays) - Learn more about slices (Dynamic arrays) in Go.
+
+3. [Maps](https://github.com/Chambey-Organization/pecklin/wiki/Functions,-Slices,-Maps-&-Error-Handling#%EF%B8%8F-part-3-maps-key-value-stores) - Learn more about maps and their applications in your program.
+
+4. [Error Handling](https://github.com/Chambey-Organization/pecklin/wiki/Functions,-Slices,-Maps-&-Error-Handling#-part-4-error-handling-go-style) - Go has a unique way of handling errors other than the normal try catch in other languages. Learn how we can effectively handle errors.
 
 ---
